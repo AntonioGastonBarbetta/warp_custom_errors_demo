@@ -1,0 +1,12 @@
+target/
+**/*.rs.bk
+Cargo.lock
+*.log
+*.tmp
+*.swp
+.DS_Store
+.idea/
+.vscode/
+*.iml
+node_modules/
+.env
